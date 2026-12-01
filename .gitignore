@@ -1,0 +1,42 @@
+
+# Vivado project files
+*.xpr
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+
+# Vivado generated directories
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.gen/
+runs/
+reports/
+
+# Simulation outputs
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vpd
+*.fsdb
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+desktop.ini
